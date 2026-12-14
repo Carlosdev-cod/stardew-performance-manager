@@ -1,0 +1,11 @@
+{
+  "Name": "Stardew Performance Manager",
+  "Author": "Carlosdev-cod",
+  "Version": "0.1.0",
+  "Description": "Correcciones anti-duplicación (multijugador y cofre lleno), monitor de FPS y diagnóstico de rendimiento para Stardew Valley Android. / Anti-duplication fixes, FPS monitor and performance diagnostics.",
+  "UniqueID": "Carlosdev-cod.StardewPerformanceManager",
+  "EntryDll": "StardewPerformanceManager.dll",
+  "MinimumGameVersion": "1.6.15",
+  "MinimumSMAPIVersion": "4.0.0",
+  "UpdateKeys": []
+}

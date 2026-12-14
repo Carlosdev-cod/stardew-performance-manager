@@ -1,0 +1,7 @@
+bin/
+obj/
+libs/*.dll
+*.user
+*.suo
+.vs/
+pkg/
